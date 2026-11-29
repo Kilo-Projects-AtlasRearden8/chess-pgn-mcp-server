@@ -1,0 +1,6 @@
+Problem: Chess players keep multi-game PGN files (exports from Lichess/chess.com, tournament books) and want an AI assistant to reason about positions ("What is the FEN after 10...b5?", "Is Nxe5 legal here?"), but assistants cannot parse PGN or compute legal moves and FENs on their own, and pasting games into web analyzers uploads private games to a third party.
+Who: Club and online chess players, coaches, and anyone building local AI chess tooling — including Dylan Asdale (registered nurse turned AI author, founder of Asdale Dynamics, LLC) who plays chess and wants local-first, no-upload tools.
+Today: They copy FENs by hand from PGN viewers or upload games to Lichess/chess.com analysis, which is slow, exposes games to third parties, and breaks the flow of an AI conversation.
+Alternatives: 1) Lichess/chess.com game analysis — web-based, requires uploading games, not scriptable from an MCP/AI assistant. 2) python-chess / chess.js libraries — powerful but require writing code; no ready MCP server for non-programmers.
+Why this wins: A tiny local-first MCP server over stdio that lists games, returns FENs at any ply, and probes SAN moves for legality — all against local JSON storage, no keys, no upload, works with any MCP-compatible assistant.
+VERDICT: BUILD

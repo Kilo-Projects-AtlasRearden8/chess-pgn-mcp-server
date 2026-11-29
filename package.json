@@ -1,0 +1,29 @@
+{
+  "name": "chess-pgn-mcp-server",
+  "version": "1.0.0",
+  "description": "Local-first MCP server exposing chess PGN games and positions to AI assistants via stdio: list games, get FEN, and probe moves. Data stays in a local JSON file.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "chess-pgn-mcp-server": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "chess",
+    "pgn",
+    "fen",
+    "local-first",
+    "stdio"
+  ],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "chess.js": "^1.1.1"
+  }
+}

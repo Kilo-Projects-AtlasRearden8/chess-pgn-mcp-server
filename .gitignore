@@ -1,0 +1,12 @@
+*.pyc
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+data/
+dist/*.tmp
+node_modules/
+npm-debug.log*
+package-lock.json
+test/.tmp-data*/
